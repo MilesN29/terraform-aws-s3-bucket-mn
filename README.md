@@ -25,3 +25,5 @@ module "s3_bucket" {
 |------|-------------|
 | bucket_id | The name of the bucket |
 | bucket_arn | The ARN of the bucket |
+
+Update ReadMe
